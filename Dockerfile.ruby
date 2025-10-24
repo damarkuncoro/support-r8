@@ -15,7 +15,7 @@ RUN apt-get update -qq && \
 # Install Bundler dan Rails
 RUN gem install bundler && gem install rails
 
-RUN rails new . --skip-bundle --database=postgresql
+RUN rails new . --skip-bundle --database=postgresql --force
 
 
 

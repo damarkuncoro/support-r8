@@ -1,8 +1,8 @@
 #!/bin/bash
 set -e
 
-# Install dependencies if Gemfile exists and bundle is not installed
-if [ -f Gemfile ] && ! bundle check > /dev/null 2>&1; then
+# Install dependencies if Gemfile exists
+if [ -f Gemfile ]; then
   echo "Installing Ruby dependencies..."
   bundle install
 fi
